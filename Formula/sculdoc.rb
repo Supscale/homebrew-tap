@@ -2,30 +2,25 @@
 class Sculdoc < Formula
   desc "PDF documents from versioned templates, renders and e-signatures from the terminal"
   homepage "https://sculdoc.com/en/docs/cli"
-  version "0.3.0"
+  version "0.3.1"
   license "Apache-2.0"
 
   on_macos do
-    on_arm do
-      url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.0/sculdoc-macos-arm64"
-      sha256 "2753bd84cc6337a7c127a3b40d293bb61cb874daf285583f8e23260d6d2ff6ba"
-    end
-
     on_intel do
-      url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.0/sculdoc-macos-x64"
-      sha256 "388003f06a7b5933b09f06c371dbc125da7e465953246792456d7177eab93b64"
+      url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.1/sculdoc-macos-x64"
+      sha256 "4f863cba473591eb7fcf9e0d6a6488a77efbb1f7531154e3c9c28e1c98e24400"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.0/sculdoc-linux-arm64"
-      sha256 "b1545a9bc9f20305f7d4e36d3849e2f920a4d02b85df45be357cf8f850ce64a8"
+      url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.1/sculdoc-linux-arm64"
+      sha256 "7368c749e75c2043b587714f9bf5c1dbe674bc675535a9854a3178c0768634fd"
     end
 
     on_intel do
-      url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.0/sculdoc-linux-x64"
-      sha256 "ceb6e9a38b296949447854e1c222516df37a85a5abddb7095be31a92b2c01ed2"
+      url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.1/sculdoc-linux-x64"
+      sha256 "6ffd17a8db8351ed7bd9fc13ad1efe2d03a5f9eca5dec3bec0be751cee63773d"
     end
   end
 
