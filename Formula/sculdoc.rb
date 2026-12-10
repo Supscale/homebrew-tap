@@ -6,6 +6,11 @@ class Sculdoc < Formula
   license "Apache-2.0"
 
   on_macos do
+    on_arm do
+      url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.1/sculdoc-macos-arm64"
+      sha256 "7ef4ba6335fdc20a6867a6d0838806111ff2291ef3077a99d66bfc578822f67a"
+    end
+
     on_intel do
       url "https://github.com/Supscale/sculdoc-cli/releases/download/v0.3.1/sculdoc-macos-x64"
       sha256 "4f863cba473591eb7fcf9e0d6a6488a77efbb1f7531154e3c9c28e1c98e24400"
